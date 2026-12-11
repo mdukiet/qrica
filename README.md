@@ -47,6 +47,7 @@ The levels come from [Inference Horizon](https://github.com/mdukiet/inference-ho
 **Example**
 - [Under_the_Glass_Test_matrix_EN.xlsx](https://github.com/mdukiet/qrica/raw/main/example/Under_the_Glass_Test_matrix_EN.xlsx) — the Under the Glass Test, coded (English, with Polish originals)
 - [Test_spod_szyby_macierz_PL.xlsx](https://github.com/mdukiet/qrica/raw/main/example/Test_spod_szyby_macierz_PL.xlsx) — the same case in Polish
+- [QRICA_blind_coding_3_coders_EN.xlsx](https://github.com/mdukiet/qrica/raw/main/example/QRICA_blind_coding_3_coders_EN.xlsx) — a pilot of blind coding, 4–7 December 2026: 30 statements coded by three coders (Małgorzata Dukiet, Claude and ChatGPT) without seeing each other’s codes. Main and alternative codes, agreement between pairs (Cohen’s κ) and among all three (Fleiss’ κ), quotes in English with Polish originals. The story behind it: [One moment, three readings](https://beyond-the-window.notion.site/One-moment-three-readings-43063a7c480d8007846aec3af2a9654e)
 
 **Using the template:** fill in the *Statements* tab (address, thread, speaker, function, quote). *Transitions* and *Matrix* fill themselves. Type your thread names under the matrix to see how many transitions each thread has and who responded. The template has room for 200 statements.
 
@@ -57,7 +58,7 @@ The levels come from [Inference Horizon](https://github.com/mdukiet/inference-ho
 - The examples are a retrospective coding of a single dialogue by a single analyst. They demonstrate the method; they are not a study.
 - The distribution of transitions depends on the procedure of the conversation, the length of the threads and the choice of unit. In the Under the Glass Test, for instance, the model’s role was to interpret, which makes R → I frequent by design.
 - QRICA records the sequence of functions; it does not say whether an interpretation was right. The optional Mechanisms layer asks a different question: how far the wording supports a particular interpretation, and where uncertainty remains. This, too, is a reading, not a verdict.
-- Agreement between independent coders has not been tested.
+- Agreement between independent coders has not been tested. The December 2026 pilot (see *Example*) measured agreement among three coders who all took part in the conversation, not independent ones.
 
 ## Related work
 
@@ -71,4 +72,3 @@ Dukiet, M. (2026). *QRICA: a coding scheme for tracing how statements change han
 
 ## License
 [LICENSE](LICENSE)
-
